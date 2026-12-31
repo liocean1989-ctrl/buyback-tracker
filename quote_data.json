@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-19T17:37:50+08:00",
+  "updated_at": "2026-12-31T17:36:34+08:00",
   "history": [
     {
       "date": "2026-09-22",
@@ -674,8 +674,8 @@
         "",
         "- Close (HKD) · 372.8 (-0.9% DoD)",
         "- Volume (mn shares) · 21.3",
-        "- Turnover (mn HKD) · 7,956",
-        "- Southbound Turnover (mn HKD) · 3,735 (46.9% of total; net buy: 865 mn)",
+        "- Turnover (mn HKD) · 7,950",
+        "- Southbound Turnover (mn HKD) · 3,735 (47.0% of total; net buy: 865 mn)",
         "- Short Selling (% of Volume) · 25.7%"
       ],
       "note": null,
@@ -692,6 +692,493 @@
         "- Turnover (mn HKD) · 26,810",
         "- Southbound Turnover (mn HKD) · 16,657 (62.1% of total; net buy: 3,840 mn)",
         "- Short Selling (% of Volume) · 12.2%"
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-20",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-20 (Friday)",
+        "",
+        "- Close (HKD) · 344 (-1.3% DoD)",
+        "- Volume (mn shares) · 41.1",
+        "- Turnover (mn HKD) · 14,080",
+        "- Southbound Turnover (mn HKD) · 6,693 (47.5% of total; net buy: 1,164 mn)",
+        "- Short Selling (% of Volume) · 9.6%"
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-23",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-23 (Monday)",
+        "",
+        "- Close (HKD) · 344 (+0% DoD)",
+        "- Volume (mn shares) · 35.3",
+        "- Turnover (mn HKD) · 11,960",
+        "- Southbound Turnover (mn HKD) · 5,502 (46.0% of total; net buy: 142 mn)",
+        "- Short Selling (% of Volume) · 11.3%"
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-24",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-24 (Tuesday)",
+        "",
+        "- Close (HKD) · 341.6 (-0.7% DoD)",
+        "- Volume (mn shares) · 29.4",
+        "- Turnover (mn HKD) · 10,120",
+        "- Southbound Turnover (mn HKD) · 4,346 (42.9% of total; net buy: 736 mn)",
+        "- Short Selling (% of Volume) · 19.2%"
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-25",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-25 (Wednesday)",
+        "",
+        "- Close (HKD) · 337.4 (-1.2% DoD)",
+        "- Volume (mn shares) · 23.6",
+        "- Turnover (mn HKD) · 8,040",
+        "- Southbound Turnover (mn HKD) · 2,861 (35.6% of total; net sell: 156 mn)",
+        "- Short Selling (% of Volume) · 7.2%",
+        "",
+        "Note: No share buyback announcement for 2026-11-25 has been observed as of this update."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-26",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-26 (Thursday)",
+        "",
+        "- Close (HKD) · 341 (+1.1% DoD)",
+        "- Volume (mn shares) · 22.8",
+        "- Turnover (mn HKD) · 7,800",
+        "- Southbound Turnover (mn HKD) · 3,201 (41.0% of total; net buy: 147 mn)",
+        "- Short Selling (% of Volume) · 8.9%",
+        "",
+        "Note: No share buyback announcement for 2026-11-26 has been observed as of this update."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-27",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-27 (Friday)",
+        "",
+        "- Close (HKD) · 352 (+3.2% DoD)",
+        "- Volume (mn shares) · 35.6",
+        "- Turnover (mn HKD) · 12,400",
+        "- Southbound Turnover (mn HKD) · 6,096 (49.2% of total; net sell: 109 mn)",
+        "- Short Selling (% of Volume) · 8.6%",
+        "",
+        "Note: No share buyback announcement for 2026-11-27 has been observed as of this update."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-11-30",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-11-30 (Monday)",
+        "",
+        "- Close (HKD) · 359.2 (+2.0% DoD)",
+        "- Volume (mn shares) · 37.2",
+        "- Turnover (mn HKD) · 13,280",
+        "- Southbound Turnover (mn HKD) · 3,591 (27.0% of total; net sell: 372 mn)",
+        "- Short Selling (% of Volume) · 15.9%",
+        "",
+        "Note: No share buyback announcement for 2026-11-30 has been observed as of this update."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-01",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-01 (Tuesday)",
+        "",
+        "- Close (HKD) · 350 (-2.6% DoD)",
+        "- Volume (mn shares) · 20.6",
+        "- Turnover (mn HKD) · 7,200",
+        "- Southbound Turnover (mn HKD) · 2,828 (39.3% of total; net buy: 226 mn)",
+        "- Short Selling (% of Volume) · 12.5%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-02",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-02 (Wednesday)",
+        "",
+        "- Close (HKD) · 345 (-1.4% DoD)",
+        "- Volume (mn shares) · 24.0",
+        "- Turnover (mn HKD) · 8,250",
+        "- Southbound Turnover (mn HKD) · 3,109 (37.7% of total; net sell: 223 mn)",
+        "- Short Selling (% of Volume) · 8.6%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-03",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-03 (Thursday)",
+        "",
+        "- Close (HKD) · 341.8 (-0.9% DoD)",
+        "- Volume (mn shares) · 13.5",
+        "- Turnover (mn HKD) · 4,620",
+        "- Southbound Turnover (mn HKD) · 2,172 (47.0% of total; net sell: 70 mn)",
+        "- Short Selling (% of Volume) · 18.9%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-04",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-04 (Friday)",
+        "",
+        "- Close (HKD) · 334.4 (-2.2% DoD)",
+        "- Volume (mn shares) · 24.8",
+        "- Turnover (mn HKD) · 8,360",
+        "- Southbound Turnover (mn HKD) · 3,363 (40.2% of total; net buy: 608 mn)",
+        "- Short Selling (% of Volume) · 17.1%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-07",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-07 (Monday)",
+        "",
+        "- Close (HKD) · 339.2 (+1.4% DoD)",
+        "- Volume (mn shares) · 21.7",
+        "- Turnover (mn HKD) · 7,380",
+        "- Southbound Turnover (mn HKD) · 2,602 (35.3% of total; net buy: 106 mn)",
+        "- Short Selling (% of Volume) · 13.4%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-08",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-08 (Tuesday)",
+        "",
+        "- Close (HKD) · 349.4 (+3.0% DoD)",
+        "- Volume (mn shares) · 22.5",
+        "- Turnover (mn HKD) · 7,840",
+        "- Southbound Turnover (mn HKD) · 3,242 (41.4% of total; net buy: 352 mn)",
+        "- Short Selling (% of Volume) · 16.5%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-09",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-09 (Wednesday)",
+        "",
+        "- Close (HKD) · 347.6 (-0.5% DoD)",
+        "- Volume (mn shares) · 18.3",
+        "- Turnover (mn HKD) · 6,380",
+        "- Southbound Turnover (mn HKD) · 1,238 (19.4% of total; net sell: 115 mn)",
+        "- Short Selling (% of Volume) · 12.8%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-10",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-10 (Thursday)",
+        "",
+        "- Close (HKD) · 349.4 (+0.5% DoD)",
+        "- Volume (mn shares) · 14.9",
+        "- Turnover (mn HKD) · 5,210",
+        "- Southbound Turnover (mn HKD) · 1,976 (37.9% of total; net buy: 512 mn)",
+        "- Short Selling (% of Volume) · 11.2%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-11",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-11 (Friday)",
+        "",
+        "- Close (HKD) · 347.2 (-0.6% DoD)",
+        "- Volume (mn shares) · 18.8",
+        "- Turnover (mn HKD) · 6,470",
+        "- Southbound Turnover (mn HKD) · 3,337 (51.6% of total; net buy: 1,308 mn)",
+        "- Short Selling (% of Volume) · 17.7%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-14",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-14 (Monday)",
+        "",
+        "- Close (HKD) · 351.2 (+1.2% DoD)",
+        "- Volume (mn shares) · 18.4",
+        "- Turnover (mn HKD) · 6,490",
+        "- Southbound Turnover (mn HKD) · 2,571 (39.6% of total; net buy: 574 mn)",
+        "- Short Selling (% of Volume) · 13.6%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-15",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-15 (Tuesday)",
+        "",
+        "- Close (HKD) · 345.4 (-1.7% DoD)",
+        "- Volume (mn shares) · 14.1",
+        "- Turnover (mn HKD) · 4,850",
+        "- Southbound Turnover (mn HKD) · 1,816 (37.4% of total; net buy: 558 mn)",
+        "- Short Selling (% of Volume) · 14.1%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-16",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-16 (Wednesday)",
+        "",
+        "- Close (HKD) · 342.4 (-0.9% DoD)",
+        "- Volume (mn shares) · 15.3",
+        "- Turnover (mn HKD) · 5,230",
+        "- Southbound Turnover (mn HKD) · 2,113 (40.4% of total; net sell: 47 mn)",
+        "- Short Selling (% of Volume) · 13.7%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-17",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-17 (Thursday)",
+        "",
+        "- Close (HKD) · 342 (-0.1% DoD)",
+        "- Volume (mn shares) · 12.3",
+        "- Turnover (mn HKD) · 4,200",
+        "- Southbound Turnover (mn HKD) · 1,553 (37.0% of total; net buy: 157 mn)",
+        "- Short Selling (% of Volume) · 21.1%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-18",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-18 (Friday)",
+        "",
+        "- Close (HKD) · 341 (-0.3% DoD)",
+        "- Volume (mn shares) · 19.4",
+        "- Turnover (mn HKD) · 6,620",
+        "- Southbound Turnover (mn HKD) · 1,937 (29.3% of total; net buy: 179 mn)",
+        "- Short Selling (% of Volume) · 15.5%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-21",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-21 (Monday)",
+        "",
+        "- Close (HKD) · 349.4 (+2.5% DoD)",
+        "- Volume (mn shares) · 23.6",
+        "- Turnover (mn HKD) · 8,220",
+        "- Southbound Turnover (mn HKD) · 3,349 (40.7% of total; net sell: 1,377 mn)",
+        "- Short Selling (% of Volume) · 13.0%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-22",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-22 (Tuesday)",
+        "",
+        "- Close (HKD) · 344.6 (-1.4% DoD)",
+        "- Volume (mn shares) · 15.3",
+        "- Turnover (mn HKD) · 5,300",
+        "- Southbound Turnover (mn HKD) · 2,559 (48.3% of total; net sell: 624 mn)",
+        "- Short Selling (% of Volume) · 10.9%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-23",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-23 (Wednesday)",
+        "",
+        "- Close (HKD) · 360.6 (+4.6% DoD)",
+        "- Volume (mn shares) · 39.8",
+        "- Turnover (mn HKD) · 14,330",
+        "- Southbound Turnover (mn HKD) · 8,973 (62.6% of total; net sell: 11 mn)",
+        "- Short Selling (% of Volume) · 14.3%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-24",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-24 (Thursday)",
+        "",
+        "- Close (HKD) · 359 (-0.4% DoD)",
+        "- Volume (mn shares) · 10.1",
+        "- Turnover (mn HKD) · 3,620",
+        "- Southbound Turnover (mn HKD) · 1,987 (54.9% of total; net buy: 394 mn)",
+        "- Short Selling (% of Volume) · 20.4%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-28",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-28 (Monday)",
+        "",
+        "- Close (HKD) · 351.8 (-2.0% DoD)",
+        "- Volume (mn shares) · 15.7",
+        "- Turnover (mn HKD) · 5,530",
+        "- Southbound Turnover (mn HKD) · 3,229 (58.4% of total; net buy: 287 mn)",
+        "- Short Selling (% of Volume) · 25.5%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-29",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-29 (Tuesday)",
+        "",
+        "- Close (HKD) · 348.2 (-1.0% DoD)",
+        "- Volume (mn shares) · 13.1",
+        "- Turnover (mn HKD) · 4,580",
+        "- Southbound Turnover (mn HKD) · 1,936 (42.3% of total; net sell: 166 mn)",
+        "- Short Selling (% of Volume) · 14.5%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-30",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-30 (Wednesday)",
+        "",
+        "- Close (HKD) · 352.8 (+1.3% DoD)",
+        "- Volume (mn shares) · 17.8",
+        "- Turnover (mn HKD) · 6,290",
+        "- Southbound Turnover (mn HKD) · 2,171 (34.5% of total; net sell: 407 mn)",
+        "- Short Selling (% of Volume) · 13.4%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
+      ],
+      "note": null,
+      "alert": null
+    },
+    {
+      "date": "2026-12-31",
+      "lines": [
+        "Tencent 700.HK · Daily Market Data",
+        "2026-12-31 (Thursday)",
+        "",
+        "- Close (HKD) · 350.6 (-0.6% DoD)",
+        "- Volume (mn shares) · 11.4",
+        "- Turnover (mn HKD) · 3,980",
+        "- Southbound Turnover (mn HKD) · 2,145 (53.9% of total; net buy: 52 mn)",
+        "- Short Selling (% of Volume) · 17.0%",
+        "",
+        "Note: No Tencent share buyback since its results announcement on 2026-11-18."
       ],
       "note": null,
       "alert": null
